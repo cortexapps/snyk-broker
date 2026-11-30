@@ -62,7 +62,7 @@
   "dependencies": {
     "axios": "^1.20.0",
     "axios-retry": "^4.5.0",
-    "body-parser": "^1.20.3",
+    "body-parser": "^1.20.9",
     "bunyan": "^1.8.12",
     "camelcase": "^5.3.1",
     "clarify": "^2.0.0",
@@ -133,6 +133,7 @@
     "nanoid": "~3.3.18",
     "moment": "^2.31.0",
     "proxy-addr": "^2.0.8",
+    "body-parser": "$body-parser",
     "express": {
       "path-to-regexp": "0.1.13"
     },
